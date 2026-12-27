@@ -1,0 +1,30 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Secrets
+.env
+*.key
+credentials.json
+
+# Large satellite data
+*.tif
+*.tiff
+*.jp2
+*.vrt
+*.zip
+
+# Temporary files
+.DS_Store
+*.log
+
+# Generated outputs
+data/processed/*
+outputs/maps/*
+outputs/charts/*
+outputs/metrics/*
+
+# Keep directory structure
+!.gitkeep
